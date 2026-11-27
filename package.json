@@ -1,0 +1,20 @@
+{
+  "name": "mikustage",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "AI 对话 + 音乐舞蹈的初音未来虚拟演唱会",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch-assets": "node scripts/download-assets.mjs"
+  },
+  "dependencies": {
+    "@takahirox/three-mmd": "^0.1.4",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
