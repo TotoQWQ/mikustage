@@ -1,11 +1,11 @@
 把你的音频文件放到这个目录(与歌单一一对应):
 
   blessing.mp3        → Blessing(halyosy)          [已有]
-  love-trial.mp3      → 恋爱裁判(40mP)
+  love-trial.mp3      → 恋爱裁判(40mP)          [已有]
   miku-miku.mp3       → みくみくにしてあげる(ika)
   senbonzakura.mp3    → 千本桜(黒うさP)
   romeo.mp3           → ロミオとシンデレラ(doriko)
-  shinkaishoujo.mp3   → 深海少女(ゆうゆ)
+  shinkaishoujo.mp3   → 深海少女(ゆうゆ)          [已有]
   melancholic.mp3     → メランコリック(Junky)
   best-of-me.mp3      → Best of Me
 

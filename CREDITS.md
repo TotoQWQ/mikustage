@@ -14,11 +14,11 @@
 |---|---|---|
 | WAVEFILE | 「WAVEFILE」モーション配布 hino(トレース:かんな＠むーみん,niconico sm13147122) | 「WAVEFILE」ラマーズP(LamazeP),Piapro 非商用可,niconico sm11938255 |
 | Blessing | WAVEFILE 动作镜像变体 + 镜像镜头(自动变速贴合曲速) | 「Blessing」halyosy feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&KAITO&MEIKO,KARENT《初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM》(2022),音频取自网易云音乐(`music/blessing.mp3`,128kbps) |
-| 恋爱裁判 | bestofme 动作(自动变速) | 「恋愛裁判」40mP feat. 初音ミク,**自备音频**(`music/love-trial.mp3`) |
+| 恋爱裁判 | bestofme 动作(自动变速) | 「恋愛裁判」40mP feat. 初音ミク,专辑《41m》(2014;原曲 2014 年 niconico sm23687692),音频取自网易云音乐(`music/love-trial.mp3`,128kbps) |
 | みくみくにしてあげる | 001 动作 | 「みくみくにしてあげる♪【してやんよ】」ika feat. 初音ミク,**自备音频**(`music/miku-miku.mp3`) |
 | 千本桜 | bestofme 动作镜像变体 | 「千本桜」黒うさP feat. 初音ミク,**自备音频**(`music/senbonzakura.mp3`) |
 | ロミオとシンデレラ | WAVEFILE 动作(自动变速) | 「ロミオとシンデレラ」doriko feat. 初音ミク,**自备音频**(`music/romeo.mp3`) |
-| 深海少女 | WAVEFILE 动作镜像变体 | 「深海少女」ゆうゆ feat. 初音ミク,**自备音频**(`music/shinkaishoujo.mp3`) |
+| 深海少女 | WAVEFILE 动作镜像变体 | 「深海少女」ゆうゆ feat. 初音ミク,ゆうゆ 自发行单曲(2022;原曲 2010 年 niconico sm11448603),音频取自网易云音乐(`music/shinkaishoujo.mp3`,128kbps) |
 | メランコリック | bestofme 动作 | 「メランコリック」Junky feat. 初音ミク,**自备音频**(`music/melancholic.mp3`) |
 | Best of Me | bestofme 动作镜像变体 | **自备音频**(`music/best-of-me.mp3`) |
 
