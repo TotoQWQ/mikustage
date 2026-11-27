@@ -76,6 +76,20 @@ export const PLAYLIST = [
     music: BASE + 'assets/mmd/music/best-of-me.mp3',
     dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
     camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
+  },
+  {
+    id: 'unravel',
+    name: 'Unravel(TK cover·自备音频)',
+    music: BASE + 'assets/mmd/music/unravel.mp3',
+    dance: BASE + 'assets/mmd/dances/unravel_rize.vmd',
+    camera: BASE + 'assets/mmd/dances/unravel_cam.vmd'
+  },
+  {
+    id: 'damdadi',
+    name: 'Dam Dadi Doo(完整版)',
+    music: BASE + 'assets/mmd/music/dam-dadi-doo.mp3',
+    dance: BASE + 'assets/mmd/dances/damdadi.vmd',
+    camera: BASE + 'assets/mmd/dances/damdadi_cam.vmd'
   }
 ];
 
