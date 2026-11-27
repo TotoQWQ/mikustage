@@ -32,50 +32,50 @@ export const PLAYLIST = [
     id: 'lovetrial',
     name: '恋爱裁判(40mP)',
     music: BASE + 'assets/mmd/music/love-trial.mp3',
-    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    dance: BASE + 'assets/mmd/dances/gen_lovetrial.vmd',
     camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'mikumiku',
     name: 'みくみくにしてあげる(ika)',
     music: BASE + 'assets/mmd/music/miku-miku.mp3',
-    dance: BASE + 'assets/mmd/dances/wavefile_mirror.vmd',
-    camera: BASE + 'assets/mmd/dances/wavefile_camera_mirror.vmd'
+    dance: BASE + 'assets/mmd/dances/gen_mikumiku.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'senbonzakura',
     name: '千本桜(黒うさP)',
     music: BASE + 'assets/mmd/music/senbonzakura.mp3',
-    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    dance: BASE + 'assets/mmd/dances/gen_senbonzakura.vmd',
     camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'romeo',
     name: 'ロミオとシンデレラ(doriko)',
     music: BASE + 'assets/mmd/music/romeo.mp3',
-    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    dance: BASE + 'assets/mmd/dances/gen_romeo.vmd',
     camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'shinkaishoujo',
     name: '深海少女(ゆうゆ)',
     music: BASE + 'assets/mmd/music/shinkaishoujo.mp3',
-    dance: BASE + 'assets/mmd/dances/wavefile_mirror.vmd',
-    camera: BASE + 'assets/mmd/dances/wavefile_camera_mirror.vmd'
+    dance: BASE + 'assets/mmd/dances/gen_shinkaishoujo.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'melancholic',
     name: 'メランコリック(Junky)',
     music: BASE + 'assets/mmd/music/melancholic.mp3',
-    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    dance: BASE + 'assets/mmd/dances/gen_melancholic.vmd',
     camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'bestofme',
     name: 'Best of Me(自备音频)',
     music: BASE + 'assets/mmd/music/best-of-me.mp3',
-    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
-    camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
+    dance: BASE + 'assets/mmd/dances/gen_bestofme.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'unravel',
