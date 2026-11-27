@@ -9,9 +9,9 @@
  *    回退舞蹈的原生 BPM 自动继承其配套音乐(WAVEFILE)的检测值,
  *    两者都有时舞蹈自动变速贴合歌曲节奏(限 0.7~1.4 倍,防止离谱)
  *
- * 想加自己的歌(比如 Blessing 正式音频):
- *  把 mp3 放到 public/assets/mmd/music/ 下,改 music 路径即可。
- *  版权歌曲请自备音频,仅限个人娱乐使用。
+ * Kevin MacLeod 曲目为 FreePD 公有领域(archive.org/details/freepd 镜像)。
+ * 想加自己的歌:把 mp3 放到 public/assets/mmd/music/ 下,加一个条目即可。
+ * 版权歌曲请自备音频,仅限个人娱乐使用。
  */
 const BASE = import.meta.env.BASE_URL || '/';
 
@@ -26,16 +26,37 @@ export const PLAYLIST = [
     audioDelay: 160 / 30
   },
   {
-    id: 'dance001',
-    name: 'Motions(Kevin MacLeod)',
-    music: BASE + 'assets/mmd/music/motions.mp3',
+    id: 'heroic',
+    name: 'Heroic Adventure(Kevin MacLeod)',
+    music: BASE + 'assets/mmd/music/heroic-adventure.mp3',
     dance: BASE + 'assets/mmd/dances/001.vmd',
     camera: BASE + 'assets/mmd/dances/001-cam.vmd'
+  },
+  {
+    id: 'bollywood',
+    name: 'Bollywood Groove(Kevin MacLeod)',
+    music: BASE + 'assets/mmd/music/bollywood-groove.mp3',
+    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
+  },
+  {
+    id: 'bossbattle',
+    name: 'Boss Battle(Kevin MacLeod)',
+    music: BASE + 'assets/mmd/music/boss-battle.mp3',
+    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
   },
   {
     id: 'discoed',
     name: 'Discoed(Kevin MacLeod)',
     music: BASE + 'assets/mmd/music/discoed.mp3',
+    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
+  },
+  {
+    id: 'chasepulse',
+    name: 'Chase Pulse(Kevin MacLeod)',
+    music: BASE + 'assets/mmd/music/chase-pulse.mp3',
     dance: BASE + 'assets/mmd/dances/bestofme.vmd',
     camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
   },
@@ -43,7 +64,7 @@ export const PLAYLIST = [
     id: 'party',
     name: 'Percussive Party(Kevin MacLeod)',
     music: BASE + 'assets/mmd/music/percussive-party.mp3',
-    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',      // 镜像变体
+    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
     camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
   },
   {

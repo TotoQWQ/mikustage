@@ -4,7 +4,7 @@ import { CONFIG } from './config.js';
 /**
  * 音乐播放 + 节拍检测。
  * helper.add(audio, ...) 会让音乐与舞蹈动画同步自动开始,
- * 这里只负责:音量控制(对话压低)、FFT 低频能量、节拍闪烁包络。
+ * 这里只负责:音量控制(对话压低)、FFT 双通道节拍检测、合成心跳兜底。
  */
 export class ShowAudio {
   constructor(audio) {
@@ -18,11 +18,13 @@ export class ShowAudio {
 
     this.bass = 0;        // 平滑后的低频能量 0..1
     this.mid = 0;         // 平滑后的中频能量(低频饱和的曲目靠它打拍)
+    this.level = 0;       // 全频段能量(管弦乐等无鼓点曲目的"在响"判据)
     this.flash = 0;       // 节拍闪烁包络 0..1(检测到 beat 时置 1,快速衰减)
     this.beatCount = 0;
     this._cooldown = 0;
     this._fluxHistB = []; // 低频通量滑窗(自适应阈值)
     this._fluxHistM = []; // 中频通量滑窗
+    this._prevBass = 0;
     this._prevMid = 0;
     this._sinceBeat = 0;  // 距上次检测到节拍的秒数
     this._synthT = 0;     // 合成心跳计时
@@ -68,18 +70,19 @@ export class ShowAudio {
       this._sinceBeat += dt;
     }
 
-    // 合成心跳兜底:有些歌曲低音连续无鼓点,2 秒没检测到拍子但音乐响亮时,
-    // 按 0.5s 间隔补拍,保证灯光始终有呼吸
+    // 合成心跳兜底:管弦乐等无鼓点曲目打不出拍,只要音乐在响,
+    // 2 秒没检测到拍就按 0.55s 间隔补轻微脉冲,保证灯光始终有呼吸
     this._synthT -= dt;
-    if (this._sinceBeat > 2 && bass > 0.4 && this._synthT <= 0) {
-      this.flash = Math.max(this.flash, 0.7);
-      this._synthT = 0.5;
+    if (this._sinceBeat > 2 && (bass > 0.4 || this.level > 0.08) && this._synthT <= 0) {
+      this.flash = Math.max(this.flash, 0.55);
+      this._synthT = 0.55;
     }
 
     this._prevBass = bass;
     this._prevMid = mid;
     this.bass += (bass - this.bass) * Math.min(1, dt * 8);
     this.mid += (mid - this.mid) * Math.min(1, dt * 8);
+    this.level += (avg(1, 160) - this.level) * Math.min(1, dt * 8);
     this.flash = Math.max(0, this.flash - dt * 3.2);
   }
 }

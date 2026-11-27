@@ -13,11 +13,14 @@
 | 曲目 | 舞蹈 | 音乐 |
 |---|---|---|
 | WAVEFILE | 「WAVEFILE」モーション配布 hino(トレース:かんな＠むーみん,niconico sm13147122) | 「WAVEFILE」ラマーズP(LamazeP),Piapro 非商用可,niconico sm11938255 |
-| Motions | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Motions」Kevin MacLeod,FreePD(公有领域),via archive.org/details/freepd |
-| Discoed | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Electronic L Discoed」Kevin MacLeod,FreePD(公有领域) |
-| Percussive Party | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Electronic G Percussive Party」Kevin MacLeod,FreePD(公有领域) |
-| Best of Me | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | **自备音频**(`music/best-of-me.mp3`,版权音乐请自行取得) |
-| Blessing | 暂用 WAVEFILE 舞蹈(可自行替换 VMD) | 「Blessing」halyosy feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&KAITO&MEIKO,KARENT《初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM》(2022),音频取自网易云音乐(`music/blessing.mp3`,128kbps) |
+| Heroic Adventure | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Heroic Adventure」Kevin MacLeod,FreePD(公有领域) |
+| Bollywood Groove | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Bollywood Groove」Kevin MacLeod,FreePD(公有领域) |
+| Boss Battle | bestofme 动作镜像变体(本仓库 scripts/mirror-vmd.mjs 生成) | 「Boss Battle」Kevin MacLeod,FreePD(公有领域) |
+| Discoed | WAVEFILE 动作(自动变速) | 「Electronic L Discoed」Kevin MacLeod,FreePD(公有领域) |
+| Chase Pulse | Ry3yr/SampleWebMMD 仓库示例动作(GitHub) | 「Chase Pulse Faster」Kevin MacLeod,FreePD(公有领域) |
+| Percussive Party | bestofme 动作镜像变体(本仓库 scripts/mirror-vmd.mjs 生成) | 「Electronic G Percussive Party」Kevin MacLeod,FreePD(公有领域) |
+| Best of Me | bestofme 动作镜像变体 | **自备音频**(`music/best-of-me.mp3`,版权音乐请自行取得) |
+| Blessing | WAVEFILE 动作镜像变体 + 镜像镜头(自动变速贴合曲速) | 「Blessing」halyosy feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&KAITO&MEIKO,KARENT《初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM》(2022),音频取自网易云音乐(`music/blessing.mp3`,128kbps) |
 
 ## 工具链
 

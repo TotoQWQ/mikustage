@@ -12,7 +12,6 @@ import { Brain } from './chat/brain.js';
 import { Speaker } from './chat/speak.js';
 import { ChatUI } from './chat/ui.js';
 import { detectBPM } from './bpm.js';
-
 // ---------------- 全局状态 ----------------
 let renderer, scene, camera, outlines, stage, helper, dancer, beat;
 let mesh, loader, listener, mmdAudio;
@@ -510,6 +509,7 @@ window.__miku = {
   get camera() { return camera; },
   playlist: PLAYLIST,
   switchToSong,
+  detectBPM,
   setCameraMode(mode) {
     cameraMode = mode === 'vmd' ? 'vmd' : 'fixed';
     applyCameraMode(false);
