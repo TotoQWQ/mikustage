@@ -2,7 +2,7 @@
  * 曲目歌单。
  *
  * 字段:
- *  - music: 音频路径。文件不存在时该曲目以"无声舞蹈"模式演出(节点会提示)
+ *  - music: 音频路径(相对部署子路径,BASE 前缀已加)。文件不存在时该曲目以"无声舞蹈"模式演出(节点会提示)
  *  - dance: 舞蹈 VMD;为 null 时回退使用 fallback 舞蹈
  *  - camera: 镜头 VMD(可选);为 null 时使用固定全景机位
  *  - bpm / danceBpm: 可选手动标注;不填则歌曲 BPM 自动检测,
@@ -13,54 +13,56 @@
  *  把 mp3 放到 public/assets/mmd/music/ 下,改 music 路径即可。
  *  版权歌曲请自备音频,仅限个人娱乐使用。
  */
+const BASE = import.meta.env.BASE_URL || '/';
+
 export const PLAYLIST = [
   {
     id: 'wavefile',
     name: 'WAVEFILE(ラマーズP)',
-    music: '/assets/mmd/audios/wavefile_short.mp3',
-    dance: '/assets/mmd/vmds/wavefile_v2.vmd',
-    camera: '/assets/mmd/vmds/wavefile_camera.vmd',
+    music: BASE + 'assets/mmd/audios/wavefile_short.mp3',
+    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd',
     // 官方示例的对齐参数:音乐在舞蹈开始后 160 帧(30fps)才进
     audioDelay: 160 / 30
   },
   {
     id: 'dance001',
     name: 'Motions(Kevin MacLeod)',
-    music: '/assets/mmd/music/motions.mp3',
-    dance: '/assets/mmd/dances/001.vmd',
-    camera: '/assets/mmd/dances/001-cam.vmd'
+    music: BASE + 'assets/mmd/music/motions.mp3',
+    dance: BASE + 'assets/mmd/dances/001.vmd',
+    camera: BASE + 'assets/mmd/dances/001-cam.vmd'
   },
   {
     id: 'discoed',
     name: 'Discoed(Kevin MacLeod)',
-    music: '/assets/mmd/music/discoed.mp3',
-    dance: '/assets/mmd/dances/bestofme.vmd',
-    camera: '/assets/mmd/dances/bestofme-cam.vmd'
+    music: BASE + 'assets/mmd/music/discoed.mp3',
+    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
   },
   {
     id: 'party',
     name: 'Percussive Party(Kevin MacLeod)',
-    music: '/assets/mmd/music/percussive-party.mp3',
-    dance: '/assets/mmd/dances/001.vmd',
-    camera: '/assets/mmd/dances/001-cam.vmd'
+    music: BASE + 'assets/mmd/music/percussive-party.mp3',
+    dance: BASE + 'assets/mmd/dances/001.vmd',
+    camera: BASE + 'assets/mmd/dances/001-cam.vmd'
   },
   {
     id: 'bestofme',
     name: 'Best of Me(自备音频)',
-    music: '/assets/mmd/music/best-of-me.mp3',      // ← 把音频放到这个路径即可点亮
-    dance: '/assets/mmd/dances/bestofme.vmd',
-    camera: '/assets/mmd/dances/bestofme-cam.vmd'
+    music: BASE + 'assets/mmd/music/best-of-me.mp3',      // ← 把音频放到这个路径即可点亮
+    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
   },
   {
     id: 'blessing',
     name: 'Blessing(halyosy)',
-    music: '/assets/mmd/music/blessing.mp3',
+    music: BASE + 'assets/mmd/music/blessing.mp3',
     dance: null,                                     // 回退用 WAVEFILE 舞蹈 + 变速
     camera: null
   }
 ];
 
-export const FALLBACK_DANCE = '/assets/mmd/vmds/wavefile_v2.vmd';
+export const FALLBACK_DANCE = BASE + 'assets/mmd/vmds/wavefile_v2.vmd';
 
 export function getSong(id) {
   return PLAYLIST.find(s => s.id === id) || PLAYLIST[0];

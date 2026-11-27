@@ -1,4 +1,8 @@
 // 全局配置
+// 资源相对路径:开发环境 BASE_URL='/',GitHub Pages 子路径部署时为 './',
+// 这样无论部署在哪一级子路径都能正确加载
+const BASE = import.meta.env.BASE_URL || '/';
+
 export const CONFIG = {
   llm: {
     // OpenAI 兼容接口(默认智谱 GLM;留空 apiKey 则走本地演示模式,不联网)
@@ -29,11 +33,11 @@ export const CONFIG = {
     duckVolume: 0.22,
     // 说完话到恢复舞蹈的缓冲秒数
     resumeDelay: 1.2,
-    // 资源路径
-    modelFile: '/assets/mmd/miku/miku_v2.pmd',
-    danceVmd: '/assets/mmd/vmds/wavefile_v2.vmd',
-    cameraVmd: '/assets/mmd/vmds/wavefile_camera.vmd',
-    audioFile: '/assets/mmd/audios/wavefile_short.mp3',
+    // 资源路径(相对部署子路径)
+    modelFile: BASE + 'assets/mmd/miku/miku_v2.pmd',
+    danceVmd: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    cameraVmd: BASE + 'assets/mmd/vmds/wavefile_camera.vmd',
+    audioFile: BASE + 'assets/mmd/audios/wavefile_short.mp3',
     // 与官方示例一致:音频相对动画的起始延迟(30fps 下的 160 帧)
     audioDelayTime: (160 * 1) / 30
   }

@@ -241,7 +241,7 @@ function syncCameraButton() {
 // ---------------- 物理与曲目 ----------------
 
 async function initAmmo() {
-  const ammoURL = new URL('/vendor/bullet/ammo.js', document.baseURI);
+  const ammoURL = new URL('./vendor/bullet/ammo.js', document.baseURI);
   globalThis.Ammo = await globalThis.Ammo({
     locateFile: (path) => new URL(path, ammoURL).href
   });
@@ -490,7 +490,9 @@ setupBase().then(() => {
       console.log('[main] 演出开始!左上角歌单可以切歌。');
     } catch (err) {
       console.error('[main] 启动失败:', err);
-      btn.textContent = '启动失败,详见控制台';
+      btn.textContent = `启动失败: ${(err && err.message) || err}`.slice(0, 60);
+      btn.title = (err && err.stack) || '';
+      setTimeout(() => { btn.disabled = false; btn.textContent = '🎤 重试'; }, 2500);
     }
   });
 });
