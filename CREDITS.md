@@ -15,12 +15,12 @@
 | WAVEFILE | 「WAVEFILE」モーション配布 hino(トレース:かんな＠むーみん,niconico sm13147122) | 「WAVEFILE」ラマーズP(LamazeP),Piapro 非商用可,niconico sm11938255 |
 | Blessing | WAVEFILE 动作镜像变体 + 镜像镜头(自动变速贴合曲速) | 「Blessing」halyosy feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&KAITO&MEIKO,KARENT《初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM》(2022),音频取自网易云音乐(`music/blessing.mp3`,128kbps) |
 | 恋爱裁判 | bestofme 动作(自动变速) | 「恋愛裁判」40mP feat. 初音ミク,专辑《41m》(2014;原曲 2014 年 niconico sm23687692),音频取自网易云音乐(`music/love-trial.mp3`,128kbps) |
-| みくみくにしてあげる | 001 动作 | 「みくみくにしてあげる♪【してやんよ】」ika feat. 初音ミク,**自备音频**(`music/miku-miku.mp3`) |
-| 千本桜 | bestofme 动作镜像变体 | 「千本桜」黒うさP feat. 初音ミク,**自备音频**(`music/senbonzakura.mp3`) |
-| ロミオとシンデレラ | WAVEFILE 动作(自动变速) | 「ロミオとシンデレラ」doriko feat. 初音ミク,**自备音频**(`music/romeo.mp3`) |
+| みくみくにしてあげる | 001 动作 | 「みくみくにしてあげる♪【してやんよ】」ika feat. 初音ミク,专辑《Project DIVA-F Complete Collection》,音频取自网易云音乐(`music/miku-miku.mp3`,128kbps) |
+| 千本桜 | bestofme 动作镜像变体 | 「千本桜」黒うさP feat. 初音ミク,专辑《初音ミク 5thバースデーベスト ～impacts～》(原曲 2011 年 niconico sm15630734),音频取自网易云音乐(`music/senbonzakura.mp3`,128kbps) |
+| ロミオとシンデレラ | WAVEFILE 动作(自动变速) | 「ロミオとシンデレラ」doriko feat. 初音ミク,同名单曲(2008),音频取自网易云音乐(`music/romeo.mp3`,128kbps) |
 | 深海少女 | WAVEFILE 动作镜像变体 | 「深海少女」ゆうゆ feat. 初音ミク,ゆうゆ 自发行单曲(2022;原曲 2010 年 niconico sm11448603),音频取自网易云音乐(`music/shinkaishoujo.mp3`,128kbps) |
-| メランコリック | bestofme 动作 | 「メランコリック」Junky feat. 初音ミク,**自备音频**(`music/melancholic.mp3`) |
-| Best of Me | bestofme 动作镜像变体 | **自备音频**(`music/best-of-me.mp3`) |
+| メランコリック | bestofme 动作 | 「メランコリック」Junky feat. 鏡音リン,专辑《EXIT TUNES PRESENTS Vocaloanthems feat.初音ミク》(原曲 2012 年 niconico sm17159150),音频取自网易云音乐(`music/melancholic.mp3`,128kbps) |
+| Best of Me | bestofme 动作镜像变体 | 「Best Of Me (Japanese ver.)」BTS(韩语原版收于《LOVE YOURSELF 承 'Her》,2017;原版需 VIP,采用官方日文版),音频取自网易云音乐(`music/best-of-me.mp3`,128kbps) |
 
 001 / bestofme 动作出自 Ry3yr/SampleWebMMD 仓库示例(GitHub)。
 镜像变体由本仓库 `scripts/mirror-vmd.mjs` 从原舞蹈生成。

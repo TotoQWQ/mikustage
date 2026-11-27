@@ -32,22 +32,22 @@ export const PLAYLIST = [
     id: 'lovetrial',
     name: '恋爱裁判(40mP)',
     music: BASE + 'assets/mmd/music/love-trial.mp3',
-    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
-    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
+    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'mikumiku',
     name: 'みくみくにしてあげる(ika)',
     music: BASE + 'assets/mmd/music/miku-miku.mp3',
-    dance: BASE + 'assets/mmd/dances/001.vmd',
-    camera: BASE + 'assets/mmd/dances/001-cam.vmd'
+    dance: BASE + 'assets/mmd/dances/wavefile_mirror.vmd',
+    camera: BASE + 'assets/mmd/dances/wavefile_camera_mirror.vmd'
   },
   {
     id: 'senbonzakura',
     name: '千本桜(黒うさP)',
     music: BASE + 'assets/mmd/music/senbonzakura.mp3',
-    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
-    camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
+    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'romeo',
@@ -67,8 +67,8 @@ export const PLAYLIST = [
     id: 'melancholic',
     name: 'メランコリック(Junky)',
     music: BASE + 'assets/mmd/music/melancholic.mp3',
-    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
-    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
+    dance: BASE + 'assets/mmd/vmds/wavefile_v2.vmd',
+    camera: BASE + 'assets/mmd/vmds/wavefile_camera.vmd'
   },
   {
     id: 'bestofme',
