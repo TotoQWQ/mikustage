@@ -93,8 +93,13 @@ function stepShow(dt) {
 }
 
 function loop() {
-  // 限制单帧步长:低帧率环境(软件渲染)下防止物理/动画/计时器一步跨太大
-  const dt = Math.min(clock.getDelta(), 0.1);
+  // 60fps 限帧 + 单帧步长限制:
+  //  - 高刷屏(120/144Hz)会让 Bullet 物理间歇抖动(three-mmd 已知问题)
+  //  - 低帧率环境防止物理/动画/计时器一步跨太大
+  acc += Math.min(clock.getDelta(), 0.1);
+  if (acc < 1 / 61) return;
+  const dt = Math.min(acc, 0.1);
+  acc = 0;
 
   if (showStarted && !switching) {
     stepShow(dt);
@@ -119,6 +124,7 @@ function loop() {
 }
 let fpsFrames = 0;
 let fpsElapsed = 0;
+let acc = 0;
 
 // ---------------- 镜头管理 ----------------
 
@@ -274,7 +280,16 @@ async function applySong(song) {
     const danceClip = await new Promise((res, rej) =>
       loader.loadAnimation(song.dance || FALLBACK_DANCE, mesh, res, undefined, rej)
     );
-    helper.add(mesh, { animation: danceClip, physics: physicsOn, warmup: 0 });
+    helper.add(mesh, {
+      animation: danceClip,
+      physics: physicsOn,
+      warmup: 0,
+      // 物理迁到 Worker 线程:固定步长独立解算,主线程掉帧也不会带得头发/裙摆抽搐
+      // 初始化失败时包内自动回退同步物理
+      physicsMode: 'worker',
+      workerPhysics: { ammoURL: new URL('./vendor/bullet/ammo.js', document.baseURI).href },
+      onFallback: (reason) => console.warn('[main] 物理回退同步模式:', reason)
+    });
 
     // 4. 镜头轨:两种镜头模式下都挂进 helper(保证时间轴一致),是否启用由 cameraMode 决定
     if (song.camera) {
