@@ -17,10 +17,13 @@ export class ShowAudio {
     this.freq = new Uint8Array(this.analyser.analyser.frequencyBinCount);
 
     this.bass = 0;        // 平滑后的低频能量 0..1
+    this.mid = 0;         // 平滑后的中频能量(低频饱和的曲目靠它打拍)
     this.flash = 0;       // 节拍闪烁包络 0..1(检测到 beat 时置 1,快速衰减)
     this.beatCount = 0;
     this._cooldown = 0;
-    this._fluxHist = [];  // 能量通量滑窗(自适应阈值)
+    this._fluxHistB = []; // 低频通量滑窗(自适应阈值)
+    this._fluxHistM = []; // 中频通量滑窗
+    this._prevMid = 0;
     this._sinceBeat = 0;  // 距上次检测到节拍的秒数
     this._synthT = 0;     // 合成心跳计时
   }
@@ -33,20 +36,30 @@ export class ShowAudio {
 
   update(dt) {
     this.analyser.analyser.getByteFrequencyData(this.freq);
-    // 44.1kHz / 1024 ≈ 43Hz/bin → 取 bin 1..3 (~43-130Hz) 鼓点频段
-    let sum = 0;
-    for (let i = 1; i <= 3; i++) sum += this.freq[i];
-    const bass = sum / (3 * 255);
+    const avg = (lo, hi) => {
+      let s = 0;
+      for (let i = lo; i <= hi; i++) s += this.freq[i];
+      return s / ((hi - lo + 1) * 255);
+    };
+    // 44.1kHz / 1024 ≈ 43Hz/bin:低频取 1..3(鼓点),中频取 12..40(~0.5-1.7kHz 旋律/军鼓)
+    const bass = avg(1, 3);
+    const mid = avg(12, 40);
 
-    // 自适应能量通量:通量 > 滑窗均值×2.2 时判定为一拍
-    const flux = Math.max(0, bass - this._prevBass);
-    this._fluxHist.push(flux);
-    if (this._fluxHist.length > 90) this._fluxHist.shift();
-    const fluxMean = this._fluxHist.reduce((a, b) => a + b, 0) / this._fluxHist.length;
-    const threshold = Math.max(0.045, fluxMean * 2.2);
+    // 双通道自适应能量通量:有些曲目低频全程饱和(恒满),中频起伏仍可打拍
+    const fluxB = Math.max(0, bass - this._prevBass);
+    const fluxM = Math.max(0, mid - this._prevMid);
+    this._fluxHistB.push(fluxB);
+    if (this._fluxHistB.length > 90) this._fluxHistB.shift();
+    this._fluxHistM.push(fluxM);
+    if (this._fluxHistM.length > 90) this._fluxHistM.shift();
+    const mean = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length;
+    const thrB = Math.max(0.045, mean(this._fluxHistB) * 2.2);
+    const thrM = Math.max(0.025, mean(this._fluxHistM) * 2.2);
 
     this._cooldown -= dt;
-    if (flux > threshold && bass > 0.12 && this._cooldown <= 0) {
+    const hitB = fluxB > thrB && bass > 0.12;
+    const hitM = fluxM > thrM && mid > 0.08;
+    if ((hitB || hitM) && this._cooldown <= 0) {
       this.flash = 1;
       this.beatCount++;
       this._cooldown = 0.15;
@@ -64,7 +77,9 @@ export class ShowAudio {
     }
 
     this._prevBass = bass;
+    this._prevMid = mid;
     this.bass += (bass - this.bass) * Math.min(1, dt * 8);
+    this.mid += (mid - this.mid) * Math.min(1, dt * 8);
     this.flash = Math.max(0, this.flash - dt * 3.2);
   }
 }

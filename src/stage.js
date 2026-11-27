@@ -77,6 +77,12 @@ export class Stage {
   update(dt, beat, focus) {
     if (focus) this.focus.position.lerp(focus, Math.min(1, dt * 5));
 
+    // 追光灯位横向跟随人物:大幅走位的舞蹈也不会脱出光锥、光池永远在脚下
+    if (focus) {
+      this.spot.position.x += (focus.x - this.spot.position.x) * Math.min(1, dt * 5);
+      this.rim.position.x += (focus.x * 0.5 - this.rim.position.x) * Math.min(1, dt * 5);
+    }
+
     // 追光轻微呼吸(±8%),绝不爆闪;轮廓光随低频略强
     const flash = beat ? beat.flash : 0;
     const bass = beat ? beat.bass : 0;

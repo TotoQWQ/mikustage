@@ -43,22 +43,22 @@ export const PLAYLIST = [
     id: 'party',
     name: 'Percussive Party(Kevin MacLeod)',
     music: BASE + 'assets/mmd/music/percussive-party.mp3',
-    dance: BASE + 'assets/mmd/dances/001.vmd',
-    camera: BASE + 'assets/mmd/dances/001-cam.vmd'
+    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',      // 镜像变体
+    camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
   },
   {
     id: 'bestofme',
     name: 'Best of Me(自备音频)',
     music: BASE + 'assets/mmd/music/best-of-me.mp3',      // ← 把音频放到这个路径即可点亮
-    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
-    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
+    dance: BASE + 'assets/mmd/dances/bestofme_mirror.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme_mirror-cam.vmd'
   },
   {
     id: 'blessing',
     name: 'Blessing(halyosy)',
     music: BASE + 'assets/mmd/music/blessing.mp3',
-    dance: null,                                     // 回退用 WAVEFILE 舞蹈 + 变速
-    camera: null
+    dance: BASE + 'assets/mmd/dances/wavefile_mirror.vmd',          // 镜像变体 + 自动变速
+    camera: BASE + 'assets/mmd/dances/wavefile_camera_mirror.vmd'   // 镜像镜头编排
   }
 ];
 
