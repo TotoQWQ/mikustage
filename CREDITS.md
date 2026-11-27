@@ -21,6 +21,8 @@
 | Percussive Party | bestofme 动作镜像变体(本仓库 scripts/mirror-vmd.mjs 生成) | 「Electronic G Percussive Party」Kevin MacLeod,FreePD(公有领域) |
 | Best of Me | bestofme 动作镜像变体 | **自备音频**(`music/best-of-me.mp3`,版权音乐请自行取得) |
 | Blessing | WAVEFILE 动作镜像变体 + 镜像镜头(自动变速贴合曲速) | 「Blessing」halyosy feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&KAITO&MEIKO,KARENT《初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM》(2022),音频取自网易云音乐(`music/blessing.mp3`,128kbps) |
+| 恋爱裁判 | bestofme 动作(自动变速) | 「恋愛裁判」40mP feat. 初音ミク,**自备音频**(`music/love-trial.mp3`,版权音乐请自行取得) |
+| みくみくにしてあげる | 001 动作 | 「みくみくにしてあげる♪【してやんよ】」ika feat. 初音ミク,**自备音频**(`music/miku-miku.mp3`,版权音乐请自行取得) |
 
 ## 工具链
 

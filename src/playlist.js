@@ -80,6 +80,20 @@ export const PLAYLIST = [
     music: BASE + 'assets/mmd/music/blessing.mp3',
     dance: BASE + 'assets/mmd/dances/wavefile_mirror.vmd',          // 镜像变体 + 自动变速
     camera: BASE + 'assets/mmd/dances/wavefile_camera_mirror.vmd'   // 镜像镜头编排
+  },
+  {
+    id: 'lovetrial',
+    name: '恋爱裁判(40mP·自备音频)',
+    music: BASE + 'assets/mmd/music/love-trial.mp3',
+    dance: BASE + 'assets/mmd/dances/bestofme.vmd',
+    camera: BASE + 'assets/mmd/dances/bestofme-cam.vmd'
+  },
+  {
+    id: 'mikumiku',
+    name: 'みくみくにしてあげる(自备音频)',
+    music: BASE + 'assets/mmd/music/miku-miku.mp3',
+    dance: BASE + 'assets/mmd/dances/001.vmd',
+    camera: BASE + 'assets/mmd/dances/001-cam.vmd'
   }
 ];
 
